@@ -1,0 +1,6 @@
+{
+  "name": "VIETHIST AI — Bạch Đằng 938",
+  "description": "Triển lãm lịch sử điện ảnh và xưởng phim ngắn AI tái hiện Chiến thắng Bạch Đằng năm 938 — Nhóm 1, Lớp 10A13, K69.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
